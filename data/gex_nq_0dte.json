@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-11-30T21:30:31.357674+00:00",
-  "nqSpot": 27098.25,
+  "generatedAt": "2026-11-30T21:45:26.322817+00:00",
+  "nqSpot": 27067.75,
   "qqqSpot": 658.15,
-  "scale": 41.1734,
+  "scale": 41.127,
   "levels": [
     {
       "label": "HVL 0DTE",
-      "price": 25910.21,
+      "price": 25870.94,
       "major": true,
       "color": "#f1c40f"
     },
     {
       "label": "Call Resistance 0DTE",
-      "price": 27174.42,
+      "price": 27143.83,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 27133.25,
+      "price": 27102.71,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 27092.07,
+      "price": 27061.58,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 2",
-      "price": 27174.42,
+      "price": 27102.71,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 3",
-      "price": 27133.25,
+      "price": 27143.83,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 4",
-      "price": 27050.9,
+      "price": 27020.45,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 5",
-      "price": 27009.73,
+      "price": 26979.33,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 6",
-      "price": 27215.59,
+      "price": 27184.96,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 7",
-      "price": 26968.55,
+      "price": 26938.2,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 8",
-      "price": 27256.77,
+      "price": 27226.09,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 9",
-      "price": 26927.38,
+      "price": 26897.07,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 10",
-      "price": 26886.21,
+      "price": 26855.94,
       "major": false,
       "color": "#e74c3c"
     }
