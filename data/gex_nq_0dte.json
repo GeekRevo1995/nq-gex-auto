@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-07T16:45:28.554593+00:00",
-  "nqSpot": 26440.0,
-  "qqqSpot": 643.16,
-  "scale": 41.1098,
+  "generatedAt": "2026-12-07T17:00:29.384853+00:00",
+  "nqSpot": 26475.75,
+  "qqqSpot": 644.01,
+  "scale": 41.1108,
   "levels": [
     {
       "label": "Call Resistance 0DTE",
-      "price": 26721.4,
+      "price": 26722.0,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 26310.3,
+      "price": 26310.9,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 26310.3,
+      "price": 26310.9,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 2",
-      "price": 26433.63,
+      "price": 26598.67,
       "major": false,
-      "color": "#e74c3c"
+      "color": "#2ecc71"
     },
     {
       "label": "GEX 3",
-      "price": 26474.74,
+      "price": 26639.78,
       "major": false,
-      "color": "#e74c3c"
+      "color": "#2ecc71"
     },
     {
       "label": "GEX 4",
-      "price": 26392.52,
+      "price": 26434.23,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 5",
-      "price": 26598.07,
+      "price": 26722.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 6",
-      "price": 26721.4,
+      "price": 26557.56,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 7",
-      "price": 26351.41,
+      "price": 26393.12,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 8",
-      "price": 26639.18,
+      "price": 26352.01,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     },
     {
       "label": "GEX 9",
-      "price": 26228.08,
+      "price": 26475.34,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 10",
-      "price": 26762.51,
+      "price": 26763.11,
       "major": false,
       "color": "#2ecc71"
     }
