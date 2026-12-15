@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-15T17:30:28.333452+00:00",
-  "nqSpot": 26281.5,
-  "qqqSpot": 633.12,
-  "scale": 41.5111,
+  "generatedAt": "2026-12-15T17:45:22.198873+00:00",
+  "nqSpot": 26247.5,
+  "qqqSpot": 632.41,
+  "scale": 41.5039,
   "levels": [
     {
       "label": "Call Resistance 0DTE",
-      "price": 26359.54,
+      "price": 26355.0,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 26151.99,
+      "price": 26147.48,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 26151.99,
+      "price": 26147.48,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 2",
-      "price": 26235.01,
+      "price": 26271.99,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 3",
-      "price": 26276.52,
+      "price": 26230.48,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 4",
-      "price": 26193.5,
+      "price": 26188.98,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 5",
-      "price": 26442.56,
+      "price": 26313.49,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     },
     {
       "label": "GEX 6",
-      "price": 26567.1,
+      "price": 26438.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 7",
-      "price": 26484.07,
+      "price": 26105.97,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     },
     {
       "label": "GEX 8",
-      "price": 26525.59,
+      "price": 26562.52,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 9",
-      "price": 26318.03,
+      "price": 26479.51,
       "major": false,
-      "color": "#e74c3c"
+      "color": "#2ecc71"
     },
     {
       "label": "GEX 10",
-      "price": 26110.47,
+      "price": 26064.47,
       "major": false,
       "color": "#e74c3c"
     }
