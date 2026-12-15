@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-15T20:15:27.218410+00:00",
-  "nqSpot": 26274.5,
-  "qqqSpot": 631.95,
-  "scale": 41.5769,
+  "generatedAt": "2026-12-15T20:30:30.964966+00:00",
+  "nqSpot": 26227.25,
+  "qqqSpot": 631.18,
+  "scale": 41.5527,
   "levels": [
     {
       "label": "Call Resistance 0DTE",
-      "price": 26401.31,
+      "price": 26385.98,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 26193.42,
+      "price": 26178.22,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 26193.42,
+      "price": 26261.32,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 2",
-      "price": 26276.58,
+      "price": 26178.22,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 3",
-      "price": 26318.16,
+      "price": 26219.77,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 4",
-      "price": 26235.0,
+      "price": 26302.88,
       "major": false,
-      "color": "#e74c3c"
+      "color": "#2ecc71"
     },
     {
       "label": "GEX 5",
-      "price": 26359.73,
+      "price": 26344.43,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 6",
-      "price": 26401.31,
+      "price": 26385.98,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 7",
-      "price": 26151.85,
+      "price": 26136.67,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 8",
-      "price": 26442.89,
-      "major": false,
-      "color": "#2ecc71"
-    },
-    {
-      "label": "GEX 9",
-      "price": 26110.27,
+      "price": 26095.11,
       "major": false,
       "color": "#e74c3c"
     },
     {
+      "label": "GEX 9",
+      "price": 26427.53,
+      "major": false,
+      "color": "#2ecc71"
+    },
+    {
       "label": "GEX 10",
-      "price": 26484.46,
+      "price": 26469.09,
       "major": false,
       "color": "#2ecc71"
     }
