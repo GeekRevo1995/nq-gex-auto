@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-16T22:00:32.439811+00:00",
-  "nqSpot": 26562.0,
+  "generatedAt": "2026-12-16T22:15:23.482271+00:00",
+  "nqSpot": 26564.0,
   "qqqSpot": 638.94,
-  "scale": 41.572,
+  "scale": 41.5751,
   "levels": [
     {
       "label": "HVL 0DTE",
-      "price": 26273.91,
+      "price": 26275.89,
       "major": true,
       "color": "#f1c40f"
     },
     {
       "label": "Call Resistance 0DTE",
-      "price": 26606.07,
+      "price": 26608.07,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 26190.35,
+      "price": 26192.32,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 26606.07,
+      "price": 26608.07,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 2",
-      "price": 26398.21,
+      "price": 26400.19,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 3",
-      "price": 26439.78,
+      "price": 26441.77,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 4",
-      "price": 26647.64,
+      "price": 26649.64,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 5",
-      "price": 26481.35,
+      "price": 26483.34,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 6",
-      "price": 26564.49,
+      "price": 26566.49,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 7",
-      "price": 26356.63,
+      "price": 26358.62,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 8",
-      "price": 26689.21,
+      "price": 26691.22,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 9",
-      "price": 26522.92,
+      "price": 26524.92,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 10",
-      "price": 26315.06,
+      "price": 26317.04,
       "major": false,
       "color": "#2ecc71"
     }
