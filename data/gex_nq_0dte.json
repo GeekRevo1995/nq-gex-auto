@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-23T23:49:58.795858+00:00",
-  "nqSpot": 28190.5,
+  "generatedAt": "2026-12-24T13:00:45.779684+00:00",
+  "nqSpot": 27767.66,
   "qqqSpot": 677.26,
-  "scale": 41.6243,
+  "scale": 41.0,
   "levels": [
     {
       "label": "HVL 0DTE",
-      "price": 27804.56,
+      "price": 26736.69,
       "major": true,
       "color": "#f1c40f"
     },
     {
       "label": "Call Resistance 0DTE",
-      "price": 28096.43,
+      "price": 27716.0,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 27971.56,
+      "price": 27060.0,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 28221.3,
+      "price": 27880.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 2",
-      "price": 28096.43,
+      "price": 27675.0,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     },
     {
       "label": "GEX 3",
-      "price": 28138.05,
+      "price": 27921.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 4",
-      "price": 28013.18,
+      "price": 27470.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 5",
-      "price": 28054.8,
+      "price": 27757.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 6",
-      "price": 28179.68,
+      "price": 27839.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 7",
-      "price": 27971.56,
+      "price": 27634.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 8",
-      "price": 28262.93,
+      "price": 27962.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 9",
-      "price": 28304.55,
+      "price": 27347.0,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     },
     {
       "label": "GEX 10",
-      "price": 27929.93,
+      "price": 26650.0,
       "major": false,
       "color": "#2ecc71"
     }
