@@ -1,84 +1,84 @@
 {
-  "generatedAt": "2026-12-29T14:45:30.278721+00:00",
-  "nqSpot": 28157.25,
-  "qqqSpot": 678.38,
-  "scale": 41.5066,
+  "generatedAt": "2026-12-29T15:00:30.651884+00:00",
+  "nqSpot": 28149.75,
+  "qqqSpot": 678.21,
+  "scale": 41.5063,
   "levels": [
     {
       "label": "HVL 0DTE",
-      "price": 28186.84,
+      "price": 25521.52,
       "major": true,
       "color": "#f1c40f"
     },
     {
       "label": "Call Resistance 0DTE",
-      "price": 27809.42,
+      "price": 28224.25,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 27809.42,
+      "price": 27809.19,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 28224.49,
+      "price": 28224.25,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 2",
-      "price": 28182.98,
+      "price": 28182.75,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 3",
-      "price": 28141.48,
+      "price": 28265.76,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 4",
-      "price": 27809.42,
+      "price": 28016.72,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 5",
-      "price": 28099.97,
+      "price": 28141.24,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 6",
-      "price": 28016.96,
-      "major": false,
-      "color": "#e74c3c"
-    },
-    {
-      "label": "GEX 7",
-      "price": 28266.0,
+      "price": 28307.27,
       "major": false,
       "color": "#2ecc71"
     },
     {
+      "label": "GEX 7",
+      "price": 28058.23,
+      "major": false,
+      "color": "#e74c3c"
+    },
+    {
       "label": "GEX 8",
-      "price": 27892.44,
+      "price": 28099.73,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 9",
-      "price": 28307.5,
+      "price": 27975.22,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     },
     {
       "label": "GEX 10",
-      "price": 28432.02,
+      "price": 28431.78,
       "major": false,
       "color": "#2ecc71"
     }
