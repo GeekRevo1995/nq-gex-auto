@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T21:30:33.559973+00:00",
+  "generatedAt": "2026-12-30T21:45:29.776182+00:00",
   "nqSpot": 27454.83,
   "qqqSpot": 669.63,
   "scale": 41.0,
@@ -42,13 +42,13 @@
     },
     {
       "label": "GEX 5",
-      "price": 27552.0,
+      "price": 27306.0,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 6",
-      "price": 27306.0,
+      "price": 27552.0,
       "major": false,
       "color": "#e74c3c"
     },
