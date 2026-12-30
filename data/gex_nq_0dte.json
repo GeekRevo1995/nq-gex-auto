@@ -1,78 +1,78 @@
 {
-  "generatedAt": "2026-12-30T14:00:36.879734+00:00",
-  "nqSpot": 28138.75,
+  "generatedAt": "2026-12-30T14:15:32.401361+00:00",
+  "nqSpot": 28156.75,
   "qqqSpot": 674.72,
-  "scale": 41.7043,
+  "scale": 41.731,
   "levels": [
     {
       "label": "Call Resistance 0DTE",
-      "price": 28358.95,
+      "price": 28377.09,
       "major": true,
       "color": "#3498db"
     },
     {
       "label": "Put Support 0DTE",
-      "price": 25022.6,
+      "price": 25038.61,
       "major": true,
       "color": "#e67e22"
     },
     {
       "label": "GEX 1",
-      "price": 28150.43,
+      "price": 28168.44,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 2",
-      "price": 28358.95,
-      "major": false,
-      "color": "#2ecc71"
-    },
-    {
-      "label": "GEX 3",
-      "price": 28108.72,
+      "price": 28126.7,
       "major": false,
       "color": "#e74c3c"
     },
     {
+      "label": "GEX 3",
+      "price": 28377.09,
+      "major": false,
+      "color": "#2ecc71"
+    },
+    {
       "label": "GEX 4",
-      "price": 28067.02,
+      "price": 28084.97,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 5",
-      "price": 28317.25,
+      "price": 28335.36,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 6",
-      "price": 28233.84,
+      "price": 28251.9,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 7",
-      "price": 28192.13,
+      "price": 28210.17,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 8",
-      "price": 28442.36,
+      "price": 28460.55,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 9",
-      "price": 28400.65,
+      "price": 28418.82,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 10",
-      "price": 28025.32,
+      "price": 28043.24,
       "major": false,
       "color": "#e74c3c"
     }
