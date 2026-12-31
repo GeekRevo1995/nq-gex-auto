@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T18:15:29.333320+00:00",
-  "nqSpot": 26971.44,
-  "qqqSpot": 657.84,
+  "generatedAt": "2026-12-31T18:30:28.532262+00:00",
+  "nqSpot": 27003.01,
+  "qqqSpot": 658.61,
   "scale": 41.0,
   "levels": [
     {
       "label": "HVL 0DTE",
-      "price": 17008.9,
+      "price": 16923.19,
       "major": true,
       "color": "#f1c40f"
     },
@@ -24,63 +24,63 @@
     },
     {
       "label": "GEX 1",
-      "price": 27019.0,
-      "major": false,
-      "color": "#e74c3c"
-    },
-    {
-      "label": "GEX 2",
       "price": 26978.0,
       "major": false,
       "color": "#e74c3c"
     },
     {
-      "label": "GEX 3",
+      "label": "GEX 2",
       "price": 26937.0,
       "major": false,
       "color": "#e74c3c"
     },
     {
-      "label": "GEX 4",
-      "price": 27060.0,
-      "major": false,
-      "color": "#2ecc71"
-    },
-    {
-      "label": "GEX 5",
+      "label": "GEX 3",
       "price": 26896.0,
       "major": false,
       "color": "#e74c3c"
     },
     {
-      "label": "GEX 6",
-      "price": 27142.0,
-      "major": false,
-      "color": "#2ecc71"
-    },
-    {
-      "label": "GEX 7",
-      "price": 27101.0,
-      "major": false,
-      "color": "#2ecc71"
-    },
-    {
-      "label": "GEX 8",
+      "label": "GEX 4",
       "price": 26855.0,
       "major": false,
       "color": "#e74c3c"
     },
     {
+      "label": "GEX 5",
+      "price": 27060.0,
+      "major": false,
+      "color": "#2ecc71"
+    },
+    {
+      "label": "GEX 6",
+      "price": 27019.0,
+      "major": false,
+      "color": "#e74c3c"
+    },
+    {
+      "label": "GEX 7",
+      "price": 27142.0,
+      "major": false,
+      "color": "#2ecc71"
+    },
+    {
+      "label": "GEX 8",
+      "price": 27265.0,
+      "major": false,
+      "color": "#e74c3c"
+    },
+    {
       "label": "GEX 9",
-      "price": 27183.0,
+      "price": 27101.0,
       "major": false,
       "color": "#2ecc71"
     },
     {
       "label": "GEX 10",
-      "price": 27265.0,
+      "price": 27224.0,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     }
   ]
 }
