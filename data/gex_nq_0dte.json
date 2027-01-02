@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T22:45:29.522386+00:00",
+  "generatedAt": "2027-01-02T01:43:21.755305+00:00",
   "nqSpot": 27163.32,
   "qqqSpot": 662.52,
   "scale": 41.0,
   "levels": [
     {
       "label": "HVL 0DTE",
-      "price": 27469.41,
+      "price": 27514.89,
       "major": true,
       "color": "#f1c40f"
     },
@@ -66,21 +66,21 @@
     },
     {
       "label": "GEX 8",
-      "price": 26978.0,
+      "price": 26650.0,
       "major": false,
       "color": "#e74c3c"
     },
     {
       "label": "GEX 9",
-      "price": 27306.0,
+      "price": 26978.0,
       "major": false,
-      "color": "#2ecc71"
+      "color": "#e74c3c"
     },
     {
       "label": "GEX 10",
-      "price": 26650.0,
+      "price": 27306.0,
       "major": false,
-      "color": "#e74c3c"
+      "color": "#2ecc71"
     }
   ]
 }
